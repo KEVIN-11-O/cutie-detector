@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cutie detector 3000</title>
-<meta name="claude:search" content="A playful interactive Christmas love card for a girlfriend. She holds a heart to be scanned, answers a question whose No button shrinks away, taps a strawberry cat to charge a rizz meter, catches falling kisses, lights stars that form a heart, then reads a love letter and holds a button to hug. Hot pink, sticker style, meme humour.">
+<meta name="claude:search" content="A playful interactive Christmas love card for a girlfriend. She holds a heart to be scanned, answers a question whose No button shrinks away, taps a strawberry cat to charge a rizz meter, catches falling kisses, signs a joke contract, lights stars that form a heart, walks a road of shared plans, then reads a love letter and holds a button to hug. Hot pink, sticker style, meme humour.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titan+One&family=Baloo+2:wght@600;700&display=swap">
 <style>
 :root{color-scheme:light;--p:#ff5fa8;--ink:#3d0628;--y:#ffe34d;--w:#fff6fb}
@@ -49,6 +49,13 @@ button:focus-visible{outline:4px solid #fff;outline-offset:4px}
 <section id="sk" hidden><h2 id="kt">Catch my kisses</h2><p id="kp" aria-live="polite">15 seconds. Slide your finger to move. Dodge the red flags, we do not do those here.</p><button id="kb">Start</button><div class="cat" id="me" data-g="1"></div></section>
 
 <style>
+#terms{width:min(90vw,390px);padding:16px 18px;border:3px solid var(--ink);border-radius:8px;background:#fff6fb;text-align:left;box-shadow:0 6px 0 var(--ink)}
+#terms b{display:block;font:400 21px/1.15 'Titan One',sans-serif}#terms ol{margin:8px 0;padding-left:22px;font-size:15.5px;line-height:1.34}#terms li{margin:4px 0}
+#sig{position:static;display:block;width:100%;height:84px;border:2px dashed #b0638f;border-radius:8px;background:#fff;pointer-events:auto;touch-action:none;cursor:crosshair}#terms small{font-size:14px}
+</style>
+<section id="st" hidden><div id="terms"><b>Girlfriend terms and conditions</b><ol><li>Fries must be shared. Yes, even the last one.</li><li>Hugs are non-refundable.</li><li>"I am fine" will be investigated.</li><li>Stealing his hoodies is legal and encouraged.</li><li>This contract never expires.</li><li>Tapping a glowing heart 7 times may leak classified information.</li></ol><small id="sl">Sign here with your finger</small><canvas id="sig" aria-label="Signature box"></canvas></div><button id="agree">I agree forever</button></section>
+
+<style>
 #s4{justify-content:space-between;padding-top:5vh}#s4 h2{color:#ffd3e6;text-shadow:0 0 22px #ff2f7e}
 #low{display:flex;flex-direction:column;align-items:center;gap:14px}#note{min-height:7.2em;display:grid;place-items:center;font-size:17px;text-shadow:0 1px 6px #2b0320}
 #s4 button{border-color:#fff6fb;box-shadow:0 5px 0 #ff2f7e}
@@ -65,6 +72,21 @@ button:focus-visible{outline:4px solid #fff;outline-offset:4px}
 #rs{min-height:4.4em;display:grid;place-items:center;text-shadow:0 1px 6px #2b0320}
 </style>
 <section id="s5" hidden><h2>Tap every star</h2><div id="sky"></div><p id="rs" aria-live="polite">Each one is a reason I love you</p></section>
+
+<style>
+#sec{position:fixed;inset:0;z-index:5;display:grid;place-items:center;padding:24px;background:#2b0320d9;color:#3d0628}#sec[hidden]{display:none}
+#sec div{max-width:330px;padding:22px;border-radius:8px;background:#ffe34d;transform:rotate(-2deg);animation:un .6s cubic-bezier(.2,1.5,.4,1)}#sec b{display:block;font:400 24px/1.1 'Titan One',sans-serif}#sec p{margin:10px 0 16px}#sec button{background:#fff6fb}
+#s7{overflow:hidden;justify-content:space-between;padding:5vh 0 76px}#s7 h2{color:#ffd3e6;font-size:clamp(26px,7.6vw,38px);padding:0 20px}
+#road{position:relative;width:100%;height:min(56vh,440px)}#road::after{content:"";position:absolute;inset:auto 0 0;height:46px;background:repeating-linear-gradient(90deg,#ffe34d 0 34px,transparent 34px 70px) 0 21px/70px 5px repeat-x #7a1450}
+#trk{position:absolute;inset:0 0 40px;transition:transform 1.7s cubic-bezier(.45,.05,.4,1)}
+.sg{position:absolute;bottom:0;width:min(78vw,320px);translate:-50% 0;display:flex;flex-direction:column;align-items:center}.sg span{display:block;padding:14px 16px;border:4px solid #fff6fb;border-radius:12px;background:#e0185f;color:#fff6fb;font:400 20px/1.2 'Titan One',sans-serif;text-wrap:balance}.sg::after{content:"";width:9px;height:min(26vh,190px);background:#fff6fb}
+#two{position:absolute;z-index:2;left:50%;bottom:22px;width:min(52vw,210px);translate:-50% 0;display:flex}#two .cat{flex:1;margin:0 -4px}#two path[stroke-width="9"]{stroke:#ffb3d6}#two.go .cat{animation:wk .34s infinite alternate}#two.go .cat+.cat{animation-delay:-.17s}@keyframes wk{from{transform:rotate(-6deg)}to{transform:translateY(-9px) rotate(6deg)}}
+#s7 button,#s8 button{border-color:#fff6fb;box-shadow:0 5px 0 #ff2f7e}
+#s8 h2{color:#ffd3e6}#tape{width:min(76vw,320px)}#tape svg{display:block;width:100%}#tape .rl{transform-box:fill-box;transform-origin:center}#tape.on .rl{animation:sp 2s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+</style>
+<section id="s7" hidden><h2 id="rh">Our future, walk with me</h2><div id="road"><div id="trk"></div><div id="two" aria-hidden="true"><div class="cat"></div><div class="cat" data-g="1"></div></div></div><button id="walk">Take my hand</button></section>
+<section id="s8" hidden><h2>I recorded something for you</h2><div id="tape" aria-hidden="true"><svg viewBox="0 0 300 190"><rect x="4" y="4" width="292" height="182" rx="16" fill="#ff5fa8" stroke="#fff6fb" stroke-width="6"/><rect x="28" y="24" width="244" height="104" rx="8" fill="#fff6fb"/><text x="150" y="50" text-anchor="middle" font-family="'Titan One',sans-serif" font-size="19" fill="#3d0628">for my favourite person</text><rect x="62" y="62" width="176" height="54" rx="27" fill="#3d0628"/><g class="rl"><circle cx="92" cy="89" r="20" fill="#ffe34d"/><path d="M92 71v36M76 80l32 18M108 80L76 98" stroke="#3d0628" stroke-width="5"/></g><g class="rl"><circle cx="208" cy="89" r="20" fill="#ffe34d"/><path d="M208 71v36M192 80l32 18M224 80l-32 18" stroke="#3d0628" stroke-width="5"/></g><path d="M80 186l12-38h116l12 38" fill="#e0185f" stroke="#fff6fb" stroke-width="5"/></svg></div><button id="pl">Press play</button><button id="n8" style="visibility:hidden">Open the letter</button></section>
+<div id="sec" role="dialog" aria-label="Secret message" hidden><div><b>Classified info leaked</b><p>You found the secret. So here it is: out of everyone, you are the only person I would give my last fry to. And my whole heart.</p><button id="sx">Keep it secret</button></div></div>
 
 <style>
 #s6{gap:14px;padding-top:16px}
@@ -144,7 +166,7 @@ $('tap').onclick=e=>{if(z>=100)return;z=Math.min(100,z+4);const x=e.clientX||W/2
 let ks=[],sc=0,kx=W/2,tx=W/2,kend=0,kn=0,kd=0;
 const mv=e=>{if(play)tx=Math.max(44,Math.min(W-44,e.clientX))};$('sk').onpointerdown=mv;$('sk').onpointermove=mv;
 addEventListener('keydown',e=>{if(play&&/^Arrow(Left|Right)$/.test(e.key))tx=Math.max(44,Math.min(W-44,tx+(e.key==='ArrowLeft'?-60:60)))});
-$('kb').onclick=()=>{if(kd)return end();audio();sc=0;ks=[];kx=tx=W/2;play=1;kn=0;kend=performance.now()/1000+15;$('sk').classList.add('play');$('kb').classList.add('off');$('kp').textContent='';tone(700,.2)};
+$('kb').onclick=()=>{if(kd)return go('sk','st'),pad();audio();sc=0;ks=[];kx=tx=W/2;play=1;kn=0;kend=performance.now()/1000+15;$('sk').classList.add('play');$('kb').classList.add('off');$('kp').textContent='';tone(700,.2)};
 function kisses(n,dt){const left=kend-n;$('kt').textContent=`Kisses: ${sc} · ${Math.max(0,Math.ceil(left))}s`;
  if(n>kn&&left>1.6){kn=n+.36+R()*.2;const u=R();ks.push({x:36+R()*(W-72),y:-20,v:H*(.42+R()*.22),e:u<.17?'🚩':u<.27?'💍':'💋',a:R()*6})}
  kx+=(tx-kx)*Math.min(1,dt*16);$('me').style.transform=`translateX(${kx-44}px) rotate(${Math.max(-16,Math.min(16,(tx-kx)*.25))}deg)`;
@@ -153,15 +175,24 @@ function kisses(n,dt){const left=kend-n;$('kt').textContent=`Kisses: ${sc} · ${
   if(k.y>by-20&&k.y<by+60&&Math.abs(k.x-kx)<56){if(k.e==='🚩'){sc=Math.max(0,sc-1);tone(200,.3,.3,'sawtooth',0,80);pop('red flag, ew',kx,by-40)}else{const q=k.e==='💍'?5:1;sc+=q;tone(520+sc*14,.13,.3,'triangle');burst(k.x,k.y,q>1?26:8,230);pop(q>1?'+5 WIFE MATERIAL':['+1 mwah','muah','W kiss','smooch'][R()*4|0],kx,by-40)}return false}
   return k.y<H+30});
  if(left<=0){play=0;kd=1;ks=[];$('sk').classList.remove('play');thud();burst(W/2,H/2,110,520);$('kt').textContent=`${sc} kisses caught`;$('kp').textContent='You win: me. No refunds, no returns, lifetime warranty.';setTimeout(()=>{$('kb').textContent='Claim my prize';$('kb').classList.remove('off')},700)}}
+// 3c contract
+let signed=0;function pad(){const p=$('sig'),x=p.getContext('2d'),d=Math.min(2,devicePixelRatio||1);p.width=p.clientWidth*d;p.height=p.clientHeight*d;x.scale(d,d);x.lineWidth=3.5;x.lineCap=x.lineJoin='round';x.strokeStyle='#e0185f';let dn=0;
+ const at=e=>{const b=p.getBoundingClientRect();return[e.clientX-b.x-2,e.clientY-b.y-2]};
+ p.onpointerdown=e=>{dn=1;try{p.setPointerCapture(e.pointerId)}catch(_){}x.beginPath();x.moveTo(...at(e))};
+ p.onpointermove=e=>{if(!dn)return;x.lineTo(...at(e));x.stroke();if(++signed===12)$('sl').textContent='Beautiful. Legally binding now.'};p.onpointerup=p.onpointercancel=()=>dn=0}
+$('agree').onclick=e=>{if($('agree').disabled)return;if(signed<6&&e.detail){$('sl').textContent='Nice try. Sign first, baddie.';tone(300,.25,.25,'sawtooth',0,140);return}$('agree').disabled=true;thud();burst(W/2,H*.5,110,520);pop('APPROVED',W/2,H*.4);setTimeout(end,1000)};
 // 4 finale
 const say=(s,f)=>{const n=$('note');n.textContent=s;if(!still)n.animate([{opacity:0,transform:'translateY(10px)'},{opacity:1,transform:'none'}],{duration:700,easing:'ease-out'})};
 const letter=['Okay, brainrot off for a minute. This part is real.','You are my favourite notification, my calmest place and my loudest laugh.','I did not need to ask Santa for anything this year. I already have you.','I love you. Today, next Christmas, and all the ordinary days in between.'];
 const why=['Because one text from you fixes my whole day.','Because boring things turn fun when you are there.','Because your laugh is my favourite sound.','Because you make me want to be better, without ever asking.','Because even on your worst day, you are the best part of mine.','Because my favourite place is anywhere next to you.','Because out of everyone in the world, my heart picked you.','Because it is you. It was always going to be you.'];
 let tick,wi=0;
-function end(){go('sk','s4');document.body.classList.add('end');document.title='Merry Christmas, my love';t0=performance.now()/1000;tune();$('why').style.visibility='hidden';let i=0;
+function end(){go('st','s4');document.body.classList.add('end');document.title='Merry Christmas, my love';t0=performance.now()/1000;tune();$('why').style.visibility='hidden';let i=0;
  const nxt=()=>{say(letter[i++]);if(i<letter.length)tick=setTimeout(nxt,4200);else $('why').style.visibility='visible'};setTimeout(nxt,1600)}
 $('why').onclick=()=>{tone(660,.5,.25);tone(880,.7,.2,'sine',.1);mode=2;burst(W/2,H*.4,110,460);go('s4','s5')};
-for(const q of['s4','s5','s6'])$(q).addEventListener('pointerdown',e=>{if(!e.target.closest('button,a'))burst(e.clientX,e.clientY,20,240)});
+for(const q of['s4','s5','s6','s7'])$(q).addEventListener('pointerdown',e=>{if(!e.target.closest('button,a'))burst(e.clientX,e.clientY,20,240)});
+// secret: seven taps on the glowing heart
+let hc=0;$('s4').addEventListener('pointerdown',e=>{if(Math.hypot(e.clientX-W/2,e.clientY-H*.4)>Math.min(W*.4,H*.21))return;tone(400+ ++hc*70,.2,.25);if(hc===7){thud();burst(W/2,H*.4,120,520);$('sec').hidden=false;$('sx').focus()}});
+$('sx').onclick=()=>{$('sec').hidden=true;hc=0};
 // 5 constellation: eight stars, one reason each, joined into a heart
 const P=[[50,30],[70,10],[93,24],[84,56],[50,92],[16,56],[7,24],[30,10]],on=P.map(()=>0);let lit=0;
 $('sky').innerHTML='<svg viewBox="0 0 100 100" aria-hidden="true">'+P.map((p,i)=>{const q=P[(i+1)%8];return `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}"/>`}).join('')+'</svg>'+P.map((p,i)=>`<button aria-label="Star ${i+1}" style="left:${p[0]}%;top:${p[1]}%;animation-delay:${-i*.2}s"><svg viewBox="0 0 24 24"><path d="M12 1l3.2 7.2 7.8.8-5.900 5.200 1.700 7.700L12 17.900 5.200 21.900l1.700-7.700L1 9l7.800-.8z"/></svg></button>`).join('');
@@ -170,7 +201,17 @@ const L=[...$('sky').querySelectorAll('line')];
  const q=b.getBoundingClientRect();burst(q.x+28,q.y+28,14,200);
  L.forEach((l,k)=>on[k]&&on[(k+1)%8]&&l.classList.add('on'));
  if(lit===8){$('sky').classList.add('full');[523,659,784,1047].forEach((f,k)=>tone(f,2,.22,'sine',.5+k*.13));
-  setTimeout(()=>{document.querySelector('#s5 h2').textContent='They were always our heart';burst(W/2,H*.38,150,560)},900);setTimeout(()=>{go('s5','s6');pose(0)},5600)}});
+  setTimeout(()=>{document.querySelector('#s5 h2').textContent='They were always our heart';burst(W/2,H*.38,150,560)},900);setTimeout(()=>go('s5','s7'),5600)}});
+// 5b our future
+const road=['More late night calls','A trip, just us two','Our own place, messy kitchen included','Old, grey and still annoying each other','Any road, as long as it is with you'];let rd=0;
+$('trk').innerHTML=road.map((t,i)=>`<div class="sg" style="left:${50+(i+1)*110}vw"><span>${t}</span></div>`).join('');
+$('walk').onclick=()=>{if(rd>=road.length)return leave();rd++;$('walk').style.visibility='hidden';$('two').classList.add('go');$('trk').style.transform=`translateX(${-rd*110}vw)`;for(let i=0;i<5;i++)tone(i%2?230:180,.08,.2,'triangle',i*.32);
+ setTimeout(()=>{$('two').classList.remove('go');tone(523+rd*90,1,.25);tone(659+rd*110,1.2,.2,'sine',.1);burst(W/2,H*.35,rd===5?120:18,rd===5?500:220);$('walk').textContent=rd===5?'Stay with me':'Keep walking';$('walk').style.visibility='visible'},still?50:1750)};
+// voice message: shown only when voice.mp3 sits beside this page
+let voice=null;fetch('voice.mp3').then(q=>q.ok&&/audio|mpeg|octet/.test(q.headers.get('content-type')||'')?q.blob():null).then(b=>{if(b){voice=new Audio(URL.createObjectURL(b.type.startsWith('audio')?b:new Blob([b],{type:'audio/mpeg'})));voice.onended=()=>{$('tape').classList.remove('on');$('pl').textContent='Play it again';$('n8').style.visibility='visible'}}}).catch(()=>{});
+const leave=()=>{if(voice)go('s7','s8');else{go('s7','s6');pose(0)}};
+$('pl').onclick=()=>{if(!voice.paused){voice.pause();$('tape').classList.remove('on');$('pl').textContent='Keep playing';$('n8').style.visibility='visible';return}voice.play().then(()=>{$('tape').classList.add('on');$('pl').textContent='Pause'}).catch(()=>{$('n8').style.visibility='visible'})};
+$('n8').onclick=()=>{voice.pause();go('s8','s6');pose(0)};
 // 6 letter and hug
 let hg=0,ht,hd=0;const pose=v=>{const x=(1-v)*Math.min(W*.2,90)-v*9;$('him').style.cssText=`--x:${-x}px;--t:${v*9}deg`;$('her').style.cssText=`--x:${x}px;--t:${-v*9}deg`};
 const hugged=()=>{hd=1;clearInterval(ht);pose(1);thud();navigator.vibrate?.([80,60,160]);let n=0;const q=()=>{burst(W*(.15+R()*.7),H*(.25+R()*.5),45,420);if(++n<7)setTimeout(q,330)};q();pop('Best hug ever',W/2,H*.6);tune();$('hug').hidden=true;$('wa').hidden=false};
